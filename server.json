@@ -1,1 +1,35 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json","description":"Search-theory training simulator for land/wilderness SAR, exposed as an MCP server over stdio.","name":"io.github.averiicsystemshub/ENTROFIELD","packages":[{"environmentVariables":[{"description":"Optional operator authentication token for privileged MCP tools. When unset, privileged tools require a SEARCH_MANAGER session token issued by entrofield_join.","isRequired":false,"isSecret":true,"name":"ENTROFIELD_AUTH_TOKEN"}],"identifier":"entrofield","registryType":"pypi","runtimeArguments":[{"description":"Run ENTROFIELD as an MCP server over stdio.","name":"--mcp-stdio","type":"named"}],"transport":{"type":"stdio"},"version":"1.2.1"}],"repository":{"source":"github","url":"https://github.com/averiicsystemshub/ENTROFIELD"},"version":"1.2.1"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "description": "Search-theory training simulator for land/wilderness SAR, exposed as an MCP server over stdio.",
+  "name": "io.github.averiicsystemshub/ENTROFIELD",
+  "packages": [
+    {
+      "environmentVariables": [
+        {
+          "description": "Optional operator authentication token for privileged MCP tools. When unset, privileged tools require a SEARCH_MANAGER session token issued by entrofield_join.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "ENTROFIELD_AUTH_TOKEN"
+        }
+      ],
+      "identifier": "entrofield",
+      "registryType": "pypi",
+      "runtimeArguments": [
+        {
+          "description": "Run ENTROFIELD as an MCP server over stdio.",
+          "name": "--mcp-stdio",
+          "type": "named"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.2.2"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/averiicsystemshub/ENTROFIELD"
+  },
+  "version": "1.2.2"
+}

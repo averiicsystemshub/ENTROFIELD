@@ -1,1 +1,34 @@
-{"author":"Jonathan M. M. Kayomba <averiicsystems@gmail.com>","dependencies":{},"description":"ENTROFIELD \u2014 search-theory training simulator for land/wilderness search and rescue (SAR). Python MCP server over stdio; this manifest records the publisher identity for the project (the dashboard build manifest lives in web/play/package.json).","homepage":"https://github.com/averiicsystemshub/ENTROFIELD","keywords":["mcp","model-context-protocol","search-and-rescue","sar","training","simulation"],"license":"MIT","name":"@averiicsystemshub/entrofield","organization":"AVERIIC SYSTEMS","publisher":"averiicsystemshub","repository":{"type":"git","url":"https://github.com/averiicsystemshub/ENTROFIELD.git"},"version":"1.2.1"}
+{
+  "author": "Jonathan M. M. Kayomba <averiicsystems@gmail.com>",
+  "dependencies": {},
+  "description": "ENTROFIELD \u2014 search-theory training simulator for land/wilderness search and rescue (SAR). Python MCP server over stdio; this manifest records the publisher identity for the project (the dashboard build manifest lives in web/play/package.json).",
+  "homepage": "https://github.com/averiicsystemshub/ENTROFIELD",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "search-and-rescue",
+    "sar",
+    "training",
+    "simulation"
+  ],
+  "license": "MIT",
+  "name": "@averiicsystemshub/entrofield",
+  "organization": "AVERIIC SYSTEMS",
+  "publisher": "averiicsystemshub",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/averiicsystemshub/ENTROFIELD.git"
+  },
+  "toolHandlers": {
+    "entrofield_execute_action": "entrofield.py:MCPServer.handle_tool_entrofield_execute_action",
+    "entrofield_join": "entrofield.py:MCPServer.handle_tool_entrofield_join",
+    "entrofield_lifecycle": "entrofield.py:MCPServer.handle_tool_entrofield_lifecycle",
+    "entrofield_node_checkin": "entrofield.py:MCPServer.handle_tool_entrofield_node_checkin",
+    "entrofield_query_subgraph": "entrofield.py:MCPServer.handle_tool_entrofield_query_subgraph",
+    "entrofield_register": "entrofield.py:MCPServer.handle_tool_entrofield_register",
+    "entrofield_scenario": "entrofield.py:MCPServer.handle_tool_entrofield_scenario",
+    "entrofield_simulate_step": "entrofield.py:MCPServer.handle_tool_entrofield_simulate_step"
+  },
+  "toolHandlersFile": "handlers.json",
+  "version": "1.2.2"
+}

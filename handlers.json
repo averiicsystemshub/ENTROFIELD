@@ -1,0 +1,50 @@
+{
+  "$schema": "handlers.json \u2014 machine-readable tool-to-handler map for the ENTROFIELD MCP server",
+  "server": "entrofield-mcp-server",
+  "version": "1.2.2",
+  "transport": "stdio",
+  "entrypoint": "entrofield.py --mcp-stdio",
+  "dispatch": "MCPServer._call_tool dispatches each tools/call to exactly one handler method below; the same mapping is recorded in code as MCPServer.TOOL_HANDLER_METHODS.",
+  "tools": [
+    {
+      "name": "entrofield_join",
+      "handler": "MCPServer.handle_tool_entrofield_join",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_register",
+      "handler": "MCPServer.handle_tool_entrofield_register",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_execute_action",
+      "handler": "MCPServer.handle_tool_entrofield_execute_action",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_simulate_step",
+      "handler": "MCPServer.handle_tool_entrofield_simulate_step",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_query_subgraph",
+      "handler": "MCPServer.handle_tool_entrofield_query_subgraph",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_node_checkin",
+      "handler": "MCPServer.handle_tool_entrofield_node_checkin",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_lifecycle",
+      "handler": "MCPServer.handle_tool_entrofield_lifecycle",
+      "file": "entrofield.py"
+    },
+    {
+      "name": "entrofield_scenario",
+      "handler": "MCPServer.handle_tool_entrofield_scenario",
+      "file": "entrofield.py"
+    }
+  ]
+}

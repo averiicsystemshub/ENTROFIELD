@@ -1,7 +1,7 @@
 """
 ENTROFIELD — Unified Core Simulation Engine, AIP Gateway & MCP Server
 Author: Jonathan M. M. Kayomba
-Version: 1.2.1 (M8ven findings pass: isolated MCP tool handlers, C2B session authorization, privacy/security documentation, publisher manifests)
+Version: 1.2.2 (machine-readable tool-to-handler map in handlers.json and package.json; explicit zero-dependency declaration)
 
 Changes in 1.1.0 (local prototype only, 28 November 2026):
 - Cooper POA update implemented: a sweep multiplies POA inside its
@@ -1363,7 +1363,7 @@ class MCPServer:
             version = client_version if isinstance(client_version, str) and client_version in MCP_PROTOCOL_VERSIONS else MCP_PROTOCOL_VERSION
             return self._ok(rpc_id, {
                 "protocolVersion": version,
-                "serverInfo": {"name": "entrofield-mcp-server", "version": "1.2.1"},
+                "serverInfo": {"name": "entrofield-mcp-server", "version": "1.2.2"},
                 "capabilities": {"resources": {}, "tools": {}},
             })
 
@@ -1403,7 +1403,7 @@ class MCPServer:
                     {
                         "name": "entrofield_join",
                         "title": "Join ENTROFIELD Exercise",
-                        "description": "Register a participant (search team member, subject, search manager, or assessor) in the training simulation. Call this before entrofield_execute_action. Pre-SAR role names (SEEKER/HIDER/COMMANDER/OBSERVER) are accepted as aliases.",
+                        "description": "Register a participant (search team member, subject, search manager, or assessor) in the training simulation. Returns a session_token for the joined player; privileged tools require that token. Call this before entrofield_execute_action. Pre-SAR role names (SEEKER/HIDER/COMMANDER/OBSERVER) are accepted as aliases.",
                         "annotations": {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": False},
                         "inputSchema": {
                             "type": "object",
