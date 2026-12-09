@@ -4,7 +4,7 @@
 
 **AVERIIC SYSTEMS — Systems engineering and research, Brisbane, Australia.**
 **Author:** Jonathan M. M. Kayomba
-**Version:** 1.2.1
+**Version:** 1.2.2
 
 ENTROFIELD is a search-theory training simulator for land/wilderness search and rescue (SAR). It trains search tasking: where to put search effort, and how the probability-of-area (POA) field narrows as areas are swept and cordoned.
 
@@ -148,7 +148,7 @@ No profile is a model of a real lost person. Do not describe the subject as beha
 
 ## Status
 
-Research prototype, v1.2.1. Not deployed, not validated, no production guarantees. Do not use as a basis for safety-critical, security-critical, or operational decisions without independent verification.
+Research prototype, v1.2.2. Not deployed, not validated, no production guarantees. Do not use as a basis for safety-critical, security-critical, or operational decisions without independent verification.
 
 The former web demo is archived at `web/archive/` for reference only — retired 2026-11-28, it builds its own 370-node map, is not connected to the server, and is not part of the prototype push. The live dashboard is `web/play/`.
 
